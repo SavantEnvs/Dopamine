@@ -1,0 +1,41 @@
+slices 2
+  segment __TEXT vmsize=0x28000
+  segment __DATA vmsize=0x8000
+  segment __LINKEDIT vmsize=0x38000
+slice cputype=0x100000c cpusubtype=0x0 filetype=6 ncmds=27 lcs=27 segs=3 syms=3415 mappable=1
+  dep 0xc /System/Library/Frameworks/Foundation.framework/Foundation
+  dep 0xc /usr/lib/libobjc.A.dylib
+  dep 0xc /usr/lib/libSystem.B.dylib
+  dep 0xc /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+  dep 0xc /usr/lib/libc++.1.dylib
+  dep 0xc @rpath/libswiftCore.dylib
+  dep 0x80000018 @rpath/libswiftCoreFoundation.dylib
+  dep 0x80000018 @rpath/libswiftDarwin.dylib
+  dep 0xc @rpath/libswiftDispatch.dylib
+  dep 0x80000018 @rpath/libswiftObjectiveC.dylib
+  dep 0x80000018 @rpath/libswiftos.dylib
+  dep 0xc @rpath/libswiftFoundation.dylib
+  cdhash type=2 6f6d93be6f79da12b1be83207a61181fae8a3778
+  identifier CydiaSubstrate adhoc=1
+  segment __TEXT vmsize=0x28000
+  segment __DATA_CONST vmsize=0x4000
+  segment __DATA vmsize=0x4000
+  segment __LINKEDIT vmsize=0x30000
+slice cputype=0x100000c cpusubtype=0x80000002 filetype=6 ncmds=29 lcs=29 segs=4 syms=3402 mappable=1
+  dep 0xc /System/Library/Frameworks/Foundation.framework/Foundation
+  dep 0xc /usr/lib/libobjc.A.dylib
+  dep 0xc /usr/lib/libSystem.B.dylib
+  dep 0xc /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+  dep 0xc /usr/lib/libc++.1.dylib
+  dep 0xc /usr/lib/swift/libswiftCore.dylib
+  dep 0x80000018 /usr/lib/swift/libswiftCoreFoundation.dylib
+  dep 0x80000018 /usr/lib/swift/libswiftDarwin.dylib
+  dep 0xc /usr/lib/swift/libswiftDispatch.dylib
+  dep 0x80000018 /usr/lib/swift/libswiftObjectiveC.dylib
+  dep 0x80000018 /usr/lib/swift/libswiftos.dylib
+  dep 0xc /usr/lib/swift/libswiftFoundation.dylib
+  cdhash type=2 b583747a5218455f5cb1747dd3e3dcc028aed971
+  identifier CydiaSubstrate adhoc=1
+untrusted 2
+  6f6d93be6f79da12b1be83207a61181fae8a3778
+  b583747a5218455f5cb1747dd3e3dcc028aed971

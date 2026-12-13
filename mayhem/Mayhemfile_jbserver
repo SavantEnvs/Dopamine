@@ -1,0 +1,9 @@
+project: savantenvs/Dopamine
+target: jbserver
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jbserver/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_jbserver
+    libfuzzer: true
+    timeout: 5
