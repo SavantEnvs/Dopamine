@@ -1,0 +1,26 @@
+slices 2
+  segment __PAGEZERO vmsize=0x100000000
+  segment __TEXT vmsize=0x74000
+  segment __DATA_CONST vmsize=0x4000
+  segment __DATA vmsize=0x8000
+  segment __LINKEDIT vmsize=0x18000
+slice cputype=0x1000007 cpusubtype=0x3 filetype=2 ncmds=20 lcs=20 segs=5 syms=1510 mappable=0
+  dep 0xc /opt/procursus/lib/libintl.8.dylib
+  dep 0xc /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  dep 0xc /usr/lib/libiconv.2.dylib
+  dep 0xc /usr/lib/libSystem.B.dylib
+  cdhash type=2 f4cb544eed1cf5cfb0b4b96cf650e862be86508d
+  identifier gtar adhoc=0
+  segment __PAGEZERO vmsize=0x100000000
+  segment __TEXT vmsize=0x6c000
+  segment __DATA_CONST vmsize=0x4000
+  segment __DATA vmsize=0x8000
+  segment __LINKEDIT vmsize=0x18000
+slice cputype=0x100000c cpusubtype=0x0 filetype=2 ncmds=20 lcs=20 segs=5 syms=1512 mappable=1
+  dep 0xc /opt/procursus/lib/libintl.8.dylib
+  dep 0xc /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  dep 0xc /usr/lib/libiconv.2.dylib
+  dep 0xc /usr/lib/libSystem.B.dylib
+  cdhash type=2 2dba145c5a485431715fe5e626a6012a97321628
+  identifier gtar adhoc=0
+untrusted 0

@@ -1,0 +1,9 @@
+project: savantenvs/Dopamine
+target: signatures
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/signatures/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_signatures
+    libfuzzer: true
+    timeout: 5

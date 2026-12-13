@@ -1,0 +1,9 @@
+set-debugged ret=0 result=0 markAppsAsDebugged=1 jetsamMultiplier=1.00
+set-jetsam ret=0 result=0 markAppsAsDebugged=1 jetsamMultiplier=2.50
+set-jetsam-wrongtype ret=0 result=-1 markAppsAsDebugged=1 jetsamMultiplier=2.50
+set-unknown-key ret=0 result=-1 markAppsAsDebugged=1 jetsamMultiplier=2.50
+set-debugged-off ret=0 result=0 markAppsAsDebugged=0 jetsamMultiplier=2.50
+bad-domain ret=-1 result=999 markAppsAsDebugged=0 jetsamMultiplier=2.50
+missing-domain ret=-1 result=999 markAppsAsDebugged=0 jetsamMultiplier=2.50
+bad-action ret=-1 result=999 markAppsAsDebugged=0 jetsamMultiplier=2.50
+missing-action ret=-1 result=999 markAppsAsDebugged=0 jetsamMultiplier=2.50
